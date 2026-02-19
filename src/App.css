@@ -1,0 +1,16 @@
+
+@import "tailwindcss";
+
+
+
+body{
+    background-color:rgb(242, 229, 229);
+}
+.welcome-img{
+    width: 750px;
+    margin-top: 50px;
+}
+.router{
+    width: 550px;
+   
+}
